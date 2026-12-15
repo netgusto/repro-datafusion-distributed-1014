@@ -1,0 +1,14 @@
+[package]
+name = "repro-datafusion-distributed-1014"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+async-trait = "0.1"
+datafusion = "56"
+datafusion-distributed = { git = "https://github.com/datafusion-contrib/datafusion-distributed.git", rev = "9b5584a8bc1ead02680305b5b4da244a9aa884ab", default-features = false, features = ["grpc", "parquet", "sql"] }
+tempfile = "3"
+tokio = { version = "1", features = ["full"] }
+tokio-stream = { version = "0.1", features = ["net"] }
+tonic = "0.14"
+url = "2"
